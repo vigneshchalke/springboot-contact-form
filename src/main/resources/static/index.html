@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 50px;
+        background-color: rgb(255, 0, 128);
+    }
+    input, textarea {
+        width: 300px;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: rgb(0, 0, 0);
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #45a049;
+    }
+    </style>
+<body>
+
+<h1>Contact Us</h1>
+
+<form action="http://localhost:8080/contact" method="post">
+    <input type="text" name="name" placeholder="Name" required><br><br>
+    <input type="email" name="email" placeholder="Email" required><br><br>
+    <textarea name="message" placeholder="Message"></textarea><br><br>
+    <button type="submit" value="click">Send</button>
+</form>
+
+</body>
+</html>
